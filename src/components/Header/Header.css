@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  width: 100%;
+  border-bottom: 1px solid #222;
+}
+
+/* =========================
+   HEADER CONTAINER
+========================= */
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* =========================
+   LOGO
+========================= */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-container img {
+  width: 40px;
+  height: auto;
+}
+
+.logo-container p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: black;
+}
+
+/* =========================
+   NAV MENU
+========================= */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-menu a {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: black;
+  position: relative;
+  padding-bottom: 4px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: rgb(18, 138, 212);
+}
+
+/* underline animation */
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: rgb(18, 138, 212);
+  transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   HEADER ICONS & SEARCH
+========================= */
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Search */
+.header-search {
+  display: flex;
+  align-items: center;
+}
+
+.header-search input {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+.header-search button {
+  background-color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+/* Icons */
+.header-icons .icon {
+  font-size: 20px;
+  cursor: pointer;
+  color: black;
+  transition: color 0.2s ease;
+}
+
+.header-icons .icon:hover {
+  color: rgb(18, 138, 212);
+}
+
+

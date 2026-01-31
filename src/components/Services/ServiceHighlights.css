@@ -1,0 +1,53 @@
+.service-highlights {
+    max-width: 1200px;           /* limits the width */
+    margin: 0 auto;              /* centers the container */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;                   /* space between cards */
+    padding: 20px;               /* some padding */
+    box-sizing: border-box;
+}
+
+.service {
+   display: flex;
+   align-items: flex-start;     /* align icons and text at top */
+   gap: 12px; 
+   min-width: 200px;
+   background: #f9f9f9;         /* subtle card background */
+   padding: 15px 20px;
+   border-radius: 8px;          /* rounded corners */
+   box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+   transition: transform 0.3s ease;
+}
+
+.service:hover {
+    transform: translateY(-5px); /* subtle hover effect */
+}
+
+.service-icon {
+    font-size: 28px;
+    color: rgb(18, 138, 212);     /* your main blue */
+    flex-shrink: 0;               /* prevent shrinking */
+}
+
+.service-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.service-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111;
+    margin: 0 0 4px 0;           /* small space under title */
+}
+
+.service-disc {
+    font-size: 12px;
+    color: rgb(92, 91, 91);
+    margin: 0;
+    line-height: 1.4;            /* better readability */
+}
+
+
